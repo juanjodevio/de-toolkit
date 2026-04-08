@@ -1,0 +1,3 @@
+display_name: Ticket
+short_description: Draft implementation-ready task tickets with clear description, relevant notes, and acceptance criteria.
+default_prompt: Produce a single engineering task ticket with Title, Description, Relevant Notes, and Acceptance Criteria (AC). Use a Product Owner/TPM style, make AC testable and measurable, and clearly label assumptions or open questions.
